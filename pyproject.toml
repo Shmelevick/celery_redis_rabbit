@@ -1,0 +1,13 @@
+[project]
+name = "celery-redis-rabbit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "asyncpg>=0.30.0",
+    "celery>=5.5.3",
+    "fastapi>=0.116.1",
+    "redis>=6.4.0",
+    "uvicorn>=0.35.0",
+]
